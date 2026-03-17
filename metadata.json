@@ -1,0 +1,5 @@
+{
+  "name": "Raingam PG",
+  "description": "A premium Paying Guest (PG) accommodation located in Cleve Colony, Shillong, offering a comfortable and secure home for students and working professionals.",
+  "requestFramePermissions": ["geolocation"]
+}
